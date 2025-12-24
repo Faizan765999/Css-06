@@ -1,0 +1,27 @@
+ *{
+    background-color: burlywood;
+    font-size: 40px;
+ }
+td{
+    background-color: blanchedalmond;
+    border: 5px solid green;
+text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.table-wrap{
+    border: 5px solid green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ th {
+    background-color: blanchedalmond;
+    border: 5px solid green;
+text-align: center;
+ }
